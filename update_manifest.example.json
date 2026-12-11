@@ -1,0 +1,11 @@
+{
+  "version": "1.2.7",
+  "downloadUrl": "https://github.com/PhuwanaiX2/soft-store-hub-updates/releases/download/v1.2.7/SoftStoreHub-1.2.7.exe",
+  "sha256": "A4EB25330F1E217FE1E02B211CED7F4C3DB7DED54FFEBB4CEF795AD6A007FD95",
+  "forceUpdate": false,
+  "changelog": [
+    "ปรับปรุงการใช้งาน",
+    "แก้ไขบัค",
+    "แก้ปัญหาการเข้าเซิร์ฟเวอร์ผ่าน HTTP"
+  ]
+}

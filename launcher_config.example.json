@@ -1,0 +1,8 @@
+{
+  "themePreset": "Soft Store",
+  "showPlayerCount": true,
+  "showDetailsPanel": false,
+  "autoUpdateEnabled": true,
+  "playerRefreshSeconds": 30,
+  "optimizeGraphics": false
+}

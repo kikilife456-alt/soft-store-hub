@@ -1,0 +1,37 @@
+# Build output
+*.exe
+*.pdb
+*.dll
+*.obj
+*.bin
+
+# Local backups and crash dumps
+*.bak
+*.bak-*
+*.json.bak*
+*.dmp
+*.gamelog
+crashes/
+
+# User data and runtime cache
+servers.json
+launcher_config.json
+cache/
+logs/
+github-update-repo/
+security_best_practices_report.md
+
+# IDE/editor and OS files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.new
+*.old
